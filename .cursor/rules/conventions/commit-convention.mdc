@@ -1,0 +1,18 @@
+---
+description:
+globs:
+alwaysApply: false
+---
+# 📝 Git 커밋 메시지 규약
+
+다음 규칙에 따라 Git 커밋 메시지를 작성한다. 규약은 [Conventional Commits](https://www.conventionalcommits.org)를 따른다.
+
+포맷: `<type>[optional scope]: <description>`
+
+주요 `<type>`:
+
+- feat: 새로운 기능 추가(새 노트 추가 등)
+- fix: 오탈자 수정이나 내용 수정
+- docs: 문서(노트) 보강
+- refactor: 노트 구조 변경이나 링크 정리
+- style: 서식/포맷 수정

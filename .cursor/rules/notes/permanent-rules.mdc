@@ -1,0 +1,23 @@
+---
+description: Permanent Zettel naming & template
+globs: 000_Inboxes/00_Permanents/**/*.md
+alwaysApply: false
+---
+# 💾 Save Hook (Permanent Notes)
+
+- 저장 시 modified를 자동 갱신한다.
+- tags에 주제 태그(속성 태그)가 포함되지 않은 경우 #note/needs-tagging을 자동 부여하고, 사용자에게 태그 보완을 요청한다.
+
+```yaml
+---
+description: Fleeting / Idea note helper
+globs: 100_Outboxes/**/*.md
+alwaysApply: false
+---
+```
+
+## Outbox Note Guidance
+
+- status는 fleeting으로 설정한다.
+- 퍼머넌트 노트로 승격할 가치가 있다고 판단되면, 노트 맨 앞에 %% @promotable %% 주석을 삽입한다.
+- 작성 후 48시간 이상 경과한 fleeting 노트는 사용자에게 재검토를 권한다.

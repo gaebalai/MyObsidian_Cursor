@@ -1,0 +1,19 @@
+---
+description: Source clipping normalization
+globs:
+  - "300_Sources/**.md"
+ruleType: Auto Attached
+---
+# 📚 Source Note Rules
+
+1. **Front-Matter**:
+    - global.mdc에 정의된 기본 구조를 따른다.
+    - 기존 tags에 #source/{{source_type}}를 추가한다. ({{source_type}}는 book, article, video, sns 중 하나)
+    - 아래 키가 없으면 추가한다:
+        yaml
+        source_type: book # 또는 article, video, sns
+        origin_url: "출처 URL"
+        author: ["저자명 또는 채널명"] # 배열 형식
+
+2. **인용 형식**: 가져온 본문 첫 줄 앞에 > 인용시작 라는 한 줄을 추가하고, 본문 전체를 블록 인용(각 줄 선두에 >)으로 처리한다. 출처가 기사 및 SNS인 경우 게시일, 동영상인 경우 타임코드 등의 정보를 인용 블록 바로 직전에 기록한다.
+3. **요약**: 노트 말미(DataviewJS 블록 앞)에 ## TL;DR 제목을 추가한다. 해당 제목 아래에 3줄 이내로 본문을 요약한다.

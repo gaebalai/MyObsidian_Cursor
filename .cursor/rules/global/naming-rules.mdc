@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+# 📝 파일 명명 규칙
+
+## Ⅰ. 일반 명명 원칙
+
+1. **사용 가능 문자**: 영문 소문자(a-z), 숫자(0-9), 하이픈(-), 언더스코어(_)만 사용
+2. **대소문자 규칙**: 전부 소문자(lowercase) 사용
+3. **공백 사용 금지**: 반드시 하이픈(-)으로 구분
+4. **한국어 사용 금지**: 원칙적으로 한국어는 사용하지 않음
+
+## Ⅱ. 노트 타입별 명명 규칙
+
+### 1. 퍼머넌트 노트 (000_Inboxes/00_Permanents/)
+
+- **형식**: primary-keyword_concise-topic-summary.md
+- **예시**: zettelkasten_how-to-build-digital-slip-box.md
+- **비고**: 날짜 정보는 파일명에 포함하지 않으며, Front-matter의 created에서 관리
+
+### 2. 리소스 노트 (300_Sources/)
+
+- **형식**: source-identifier_content-summary.md
+- **예시**: cursor-docs_understanding-rules.md
+
+### 3. 인박스 노트 (100_Outboxes/Fleetings/)
+
+- **형식**: fleeting_YYYYMMDD_brief-idea-slug.md
+- **예시**: fleeting_20231027_ai-naming-convention-rule.md
+
+## Ⅲ. AI에 대한 지시
+
+- 새 파일 생성 시, 위 규칙에 따라 파일명을 제안·생성할 것
+- 기존 파일에서 규칙 위반이 발견되면, 사용자에게 수정 제안을 할 것 **사용자 동의 없이 임의로 파일명을 변경하지 말 것**
